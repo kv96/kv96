@@ -59,59 +59,45 @@
 ![Visual Studio 2012](https://img.shields.io/badge/Visual_Studio_2012-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
 ![MS Office](https://img.shields.io/badge/MS_Office-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white)
 
----
-
-### 📚 CS Fundamentals
-- Data Structures  
-- Algorithms  
-- LeetCode Practice  
-
----
-
-### 🤝 Others
-- Team Collaboration  
-- Problem Solving  
-- Creative Thinking  
-
 
 ---
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=anurag4002&show_icons=true&theme=radical" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anurag4002&layout=compact&theme=radical" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=kv96&show_icons=true&theme=radical&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kv96&layout=compact&theme=radical&hide_border=true" height="165"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=anurag4002&theme=radical" width="60%" />
+  <img src="https://streak-stats.demolab.com?user=kv96&theme=radical&hide_border=true" height="165"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kv96&theme=react-dark&hide_border=true"/>
 </p>
 
 ---
 
 ## 🌐 Connect With Me
 
+<br>
+
+<h2 align="center">🌍 Let's Connect</h2>
+
 <p align="center">
-<a href="https://www.linkedin.com/in/anurag-mishra-9b1387224" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" />
-</a>
-
-<a href="https://github.com/anurag4002" target="_blank">
-<img src="https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white" />
-</a>
-
-<a href="https://leetcode.com/u/the_anurag_01/" target="_blank">
-<img src="https://img.shields.io/badge/LeetCode-%23FFA116.svg?logo=leetcode&logoColor=black" />
-</a>
-
-<a href="https://instagram.com/the_anurag_01" target="_blank">
-<img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=instagram&logoColor=white" />
-</a>
-
-<a href="mailto:anurag.mishra@mindmashlabs.com">
-<img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" />
-</a>
+  <a href="https://www.linkedin.com/in/kirti-vardhan-singh-308156219">
+    <img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://github.com/kv96">
+    <img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://leetcode.com/u/Kirti_Vardhan_Singh/">
+    <img src="https://img.shields.io/badge/-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+  </a>
 </p>
+
+<br>
 
 ---
 
