@@ -15,13 +15,13 @@
 
 ## 🚀 About Me
 
-- 🎓 **B.Tech in Information Technology (2022–2026)**  
+- 🎓 **B.Tech in Information Technology (2023–2027)**  
 - 🏫 GL Bajaj Institute of Technology & Management, Noida  
-- 💼 Software Developer Intern at **MindMash Data Labs**  
-- 💻 Strong in **Java, Spring Boot, SAP ABAP, SQL & Web Technologies**  
+- 💼 COmplete .Net-MVC Apprenticship at Mecatredz Technology Pvt. Ltd. 
+- 💻 Strong in **C++, .Net, Django, SQL & Web Technologies**  
 - 🌱 Currently learning advanced backend architecture & scalable systems  
 - 👯 Open to **Open Source & Student Collaborations**  
-- 📫 Reach me at: **anurag.mishra@mindmashlabs.com**  
+- 📫 Reach me at: **singhkv967@gmail.com**  
 - ⚡ Fun Fact: *I love building backend logic & solving real-world problems*
 
 ---
