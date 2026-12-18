@@ -118,7 +118,7 @@
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kv96&theme=tokyo-night&hide_border=true" alt="GitHub activity graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=kv96&theme=tokyo-night&hide_border=true" alt="GitHub activity graph" />
 </div>
 
 ---
